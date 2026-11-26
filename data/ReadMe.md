@@ -1,1 +1,1 @@
-
+The data for this example was extracted from Kaggle. The web page specifies that this data is used under the specified CC BY-NC-SA 4.0 license. Its use in this activity is solely for academic purposes, and no commercial gain has been derived from its use.
